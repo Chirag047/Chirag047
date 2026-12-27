@@ -5,11 +5,11 @@
 <img align='right' src="https://c.tenor.com/whgQwNlVvNkAAAAi/xero-code.gif" width="300">
 
 
-- 🔭 I’m currently working on **Webdev Projects**
+- 🔭 Currently building and exploring Web Development Projects.
 
-- 🌱 I’m currently learning **ReactJs** and **TypeScript**
+- 🌱 Exploring TypeScript, modern web technologies and new frameworks.
 
-- 📃 Resume : <a href="resume link" target="blank"><img src="https://www.vectorlogo.zone/logos/google_drive/google_drive-icon.svg" alt="Chirag Resume" height="20" /></a>
+- 📃 Resume : <a href="https://drive.google.com/file/d/1pKwxTR5mBl9pNdrsRcKS2kEPDCAH1uGt/view?usp=sharing" target="blank"><img src="https://www.vectorlogo.zone/logos/google_drive/google_drive-icon.svg" alt="Chirag Resume" height="20" /></a>
 
 <!-- - 👯 I’m looking to collaborate on **Open Source Projects** -->
 

@@ -5,9 +5,9 @@
 <img align='right' src="https://c.tenor.com/whgQwNlVvNkAAAAi/xero-code.gif" width="300">
 
 
-- 🔭 Currently building and exploring Web Development Projects.
+- 🔭 Currently building and exploring **Web Development Projects.**
 
-- 🌱 Exploring TypeScript, modern web technologies and new frameworks.
+- 🌱 Exploring **TypeScript, modern web technologies and new frameworks.**
 
 - 📃 Resume : <a href="https://drive.google.com/file/d/1pKwxTR5mBl9pNdrsRcKS2kEPDCAH1uGt/view?usp=sharing" target="blank"><img src="https://www.vectorlogo.zone/logos/google_drive/google_drive-icon.svg" alt="Chirag Resume" height="20" /></a>
 
@@ -19,7 +19,7 @@
 
 - ⚡ Interesting fact **I am a Content Creator**
 
-- 📊 Exploring **Data Analytics & Business Intelligence** using SQL, Power BI, Excel and Python.
+- 📊 Exploring **Data Analytics & Business Intelligence**.
 - 🔗 Research interests include **Blockchain, Ethereum, Smart Contracts and Gas Optimization**.
 - 🎓 **M.Tech (Research) in Software Engineering, DTU — 2026**.
 
